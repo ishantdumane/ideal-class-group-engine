@@ -1,0 +1,498 @@
+{
+  "seed": 42,
+  "count": 19,
+  "all_verified": true,
+  "benchmarks": [
+    {
+      "category": "Trivial",
+      "polynomial": "x^2 + 163",
+      "label": "Q(sqrt(-163))",
+      "degree": 2,
+      "signature": [
+        0,
+        1
+      ],
+      "discriminant": -163,
+      "index": 2,
+      "index_divisors": [
+        2
+      ],
+      "minkowski_bound": 8.127817156826563,
+      "factor_base_size": 4,
+      "relations_harvested": 14,
+      "lll_calls": 16,
+      "class_number": 1,
+      "invariant_factors": [],
+      "structure": "trivial (C1)",
+      "engine_time_ms": 81.8,
+      "pari_time_ms": 2.82,
+      "verified": true
+    },
+    {
+      "category": "Trivial",
+      "polynomial": "x^2 - 2",
+      "label": "Q(sqrt(2))",
+      "degree": 2,
+      "signature": [
+        2,
+        0
+      ],
+      "discriminant": 8,
+      "index": 1,
+      "index_divisors": [],
+      "minkowski_bound": 1.4142135623730951,
+      "factor_base_size": 0,
+      "relations_harvested": 0,
+      "lll_calls": 0,
+      "class_number": 1,
+      "invariant_factors": [],
+      "structure": "trivial (C1)",
+      "engine_time_ms": 4.65,
+      "pari_time_ms": 0.96,
+      "verified": true
+    },
+    {
+      "category": "Trivial",
+      "polynomial": "x^3 - 2",
+      "label": "Q(cbrt(2))",
+      "degree": 3,
+      "signature": [
+        1,
+        1
+      ],
+      "discriminant": -108,
+      "index": 1,
+      "index_divisors": [],
+      "minkowski_bound": 2.940420775582891,
+      "factor_base_size": 1,
+      "relations_harvested": 5,
+      "lll_calls": 45,
+      "class_number": 1,
+      "invariant_factors": [],
+      "structure": "trivial (C1)",
+      "engine_time_ms": 49.89,
+      "pari_time_ms": 1.48,
+      "verified": true
+    },
+    {
+      "category": "Cyclic Imag Quad",
+      "polynomial": "x^2 + 23",
+      "label": "Q(sqrt(-23))",
+      "degree": 2,
+      "signature": [
+        0,
+        1
+      ],
+      "discriminant": -23,
+      "index": 2,
+      "index_divisors": [
+        2
+      ],
+      "minkowski_bound": 3.0531211726846146,
+      "factor_base_size": 4,
+      "relations_harvested": 32,
+      "lll_calls": 14,
+      "class_number": 3,
+      "invariant_factors": [
+        3
+      ],
+      "structure": "C3",
+      "engine_time_ms": 31.27,
+      "pari_time_ms": 1.47,
+      "verified": true
+    },
+    {
+      "category": "Cyclic Imag Quad",
+      "polynomial": "x^2 + 47",
+      "label": "Q(sqrt(-47))",
+      "degree": 2,
+      "signature": [
+        0,
+        1
+      ],
+      "discriminant": -47,
+      "index": 2,
+      "index_divisors": [
+        2
+      ],
+      "minkowski_bound": 4.364445271138075,
+      "factor_base_size": 4,
+      "relations_harvested": 32,
+      "lll_calls": 17,
+      "class_number": 5,
+      "invariant_factors": [
+        5
+      ],
+      "structure": "C5",
+      "engine_time_ms": 30.25,
+      "pari_time_ms": 1.54,
+      "verified": true
+    },
+    {
+      "category": "Cyclic Imag Quad",
+      "polynomial": "x^2 + 71",
+      "label": "Q(sqrt(-71))",
+      "degree": 2,
+      "signature": [
+        0,
+        1
+      ],
+      "discriminant": -71,
+      "index": 2,
+      "index_divisors": [
+        2
+      ],
+      "minkowski_bound": 5.364253550534681,
+      "factor_base_size": 6,
+      "relations_harvested": 34,
+      "lll_calls": 13,
+      "class_number": 7,
+      "invariant_factors": [
+        7
+      ],
+      "structure": "C7",
+      "engine_time_ms": 31.66,
+      "pari_time_ms": 1.7,
+      "verified": true
+    },
+    {
+      "category": "Non-Cyclic Imag Quad",
+      "polynomial": "x^2 + 84",
+      "label": "Q(sqrt(-84))",
+      "degree": 2,
+      "signature": [
+        0,
+        1
+      ],
+      "discriminant": -84,
+      "index": 2,
+      "index_divisors": [
+        2
+      ],
+      "minkowski_bound": 5.834716591559996,
+      "factor_base_size": 4,
+      "relations_harvested": 31,
+      "lll_calls": 37,
+      "class_number": 4,
+      "invariant_factors": [
+        2,
+        2
+      ],
+      "structure": "C2 x C2",
+      "engine_time_ms": 36.99,
+      "pari_time_ms": 1.62,
+      "verified": true
+    },
+    {
+      "category": "Non-Cyclic Imag Quad",
+      "polynomial": "x^2 + 195",
+      "label": "Q(sqrt(-195))",
+      "degree": 2,
+      "signature": [
+        0,
+        1
+      ],
+      "discriminant": -195,
+      "index": 2,
+      "index_divisors": [
+        2
+      ],
+      "minkowski_bound": 8.889911317950448,
+      "factor_base_size": 5,
+      "relations_harvested": 34,
+      "lll_calls": 21,
+      "class_number": 4,
+      "invariant_factors": [
+        2,
+        2
+      ],
+      "structure": "C2 x C2",
+      "engine_time_ms": 29.05,
+      "pari_time_ms": 1.45,
+      "verified": true
+    },
+    {
+      "category": "Non-Cyclic Imag Quad",
+      "polynomial": "x^2 + 974",
+      "label": "Q(sqrt(-974))",
+      "degree": 2,
+      "signature": [
+        0,
+        1
+      ],
+      "discriminant": -3896,
+      "index": 1,
+      "index_divisors": [],
+      "minkowski_bound": 39.73649866158557,
+      "factor_base_size": 18,
+      "relations_harvested": 91,
+      "lll_calls": 36,
+      "class_number": 36,
+      "invariant_factors": [
+        3,
+        12
+      ],
+      "structure": "C3 x C12",
+      "engine_time_ms": 91.62,
+      "pari_time_ms": 1.87,
+      "verified": true
+    },
+    {
+      "category": "Non-Cyclic Imag Quad",
+      "polynomial": "x^2 + 4027",
+      "label": "Q(sqrt(-4027))",
+      "degree": 2,
+      "signature": [
+        0,
+        1
+      ],
+      "discriminant": -4027,
+      "index": 2,
+      "index_divisors": [
+        2
+      ],
+      "minkowski_bound": 40.399030014479024,
+      "factor_base_size": 16,
+      "relations_harvested": 72,
+      "lll_calls": 89,
+      "class_number": 9,
+      "invariant_factors": [
+        3,
+        3
+      ],
+      "structure": "C3 x C3",
+      "engine_time_ms": 82.75,
+      "pari_time_ms": 1.8,
+      "verified": true
+    },
+    {
+      "category": "Real Quad",
+      "polynomial": "x^2 - 79",
+      "label": "Q(sqrt(79))",
+      "degree": 2,
+      "signature": [
+        2,
+        0
+      ],
+      "discriminant": 316,
+      "index": 1,
+      "index_divisors": [],
+      "minkowski_bound": 8.888194417315589,
+      "factor_base_size": 7,
+      "relations_harvested": 37,
+      "lll_calls": 18,
+      "class_number": 3,
+      "invariant_factors": [
+        3
+      ],
+      "structure": "C3",
+      "engine_time_ms": 32.58,
+      "pari_time_ms": 2.69,
+      "verified": true
+    },
+    {
+      "category": "Real Quad",
+      "polynomial": "x^2 - 142",
+      "label": "Q(sqrt(142))",
+      "degree": 2,
+      "signature": [
+        2,
+        0
+      ],
+      "discriminant": 568,
+      "index": 1,
+      "index_divisors": [],
+      "minkowski_bound": 11.916375287812984,
+      "factor_base_size": 7,
+      "relations_harvested": 36,
+      "lll_calls": 25,
+      "class_number": 3,
+      "invariant_factors": [
+        3
+      ],
+      "structure": "C3",
+      "engine_time_ms": 32.53,
+      "pari_time_ms": 2.87,
+      "verified": true
+    },
+    {
+      "category": "Real Quad",
+      "polynomial": "x^2 - 229",
+      "label": "Q(sqrt(229))",
+      "degree": 2,
+      "signature": [
+        2,
+        0
+      ],
+      "discriminant": 229,
+      "index": 2,
+      "index_divisors": [
+        2
+      ],
+      "minkowski_bound": 7.566372975210778,
+      "factor_base_size": 6,
+      "relations_harvested": 33,
+      "lll_calls": 22,
+      "class_number": 3,
+      "invariant_factors": [
+        3
+      ],
+      "structure": "C3",
+      "engine_time_ms": 28.28,
+      "pari_time_ms": 1.4,
+      "verified": true
+    },
+    {
+      "category": "Complex Cubic",
+      "polynomial": "x^3 - 11",
+      "label": "Q(cbrt(11))",
+      "degree": 3,
+      "signature": [
+        1,
+        1
+      ],
+      "discriminant": -3267,
+      "index": 1,
+      "index_divisors": [],
+      "minkowski_bound": 16.1723142657059,
+      "factor_base_size": 8,
+      "relations_harvested": 57,
+      "lll_calls": 9,
+      "class_number": 2,
+      "invariant_factors": [
+        2
+      ],
+      "structure": "C2",
+      "engine_time_ms": 40.54,
+      "pari_time_ms": 2.28,
+      "verified": true
+    },
+    {
+      "category": "Complex Cubic",
+      "polynomial": "x^3 - 19",
+      "label": "Q(cbrt(19))",
+      "degree": 3,
+      "signature": [
+        1,
+        1
+      ],
+      "discriminant": -1083,
+      "index": 3,
+      "index_divisors": [
+        3
+      ],
+      "minkowski_bound": 9.311332456012488,
+      "factor_base_size": 7,
+      "relations_harvested": 50,
+      "lll_calls": 8,
+      "class_number": 3,
+      "invariant_factors": [
+        3
+      ],
+      "structure": "C3",
+      "engine_time_ms": 38.1,
+      "pari_time_ms": 2.18,
+      "verified": true
+    },
+    {
+      "category": "Complex Cubic",
+      "polynomial": "x^3 - 7",
+      "label": "Q(cbrt(7))",
+      "degree": 3,
+      "signature": [
+        1,
+        1
+      ],
+      "discriminant": -1323,
+      "index": 1,
+      "index_divisors": [],
+      "minkowski_bound": 10.291472714540118,
+      "factor_base_size": 6,
+      "relations_harvested": 39,
+      "lll_calls": 7,
+      "class_number": 3,
+      "invariant_factors": [
+        3
+      ],
+      "structure": "C3",
+      "engine_time_ms": 30.0,
+      "pari_time_ms": 1.88,
+      "verified": true
+    },
+    {
+      "category": "Totally Real Cubic",
+      "polynomial": "x^3 - 4*x - 1",
+      "label": "Totally real disc=229",
+      "degree": 3,
+      "signature": [
+        3,
+        0
+      ],
+      "discriminant": 229,
+      "index": 1,
+      "index_divisors": [],
+      "minkowski_bound": 3.3628324334270125,
+      "factor_base_size": 3,
+      "relations_harvested": 15,
+      "lll_calls": 4,
+      "class_number": 1,
+      "invariant_factors": [],
+      "structure": "trivial (C1)",
+      "engine_time_ms": 15.03,
+      "pari_time_ms": 1.36,
+      "verified": true
+    },
+    {
+      "category": "Totally Real Cubic",
+      "polynomial": "x^3 - 21*x - 28",
+      "label": "Totally real idx=2, h=3",
+      "degree": 3,
+      "signature": [
+        3,
+        0
+      ],
+      "discriminant": 3969,
+      "index": 2,
+      "index_divisors": [
+        2
+      ],
+      "minkowski_bound": 14.0,
+      "factor_base_size": 8,
+      "relations_harvested": 76,
+      "lll_calls": 9,
+      "class_number": 3,
+      "invariant_factors": [
+        3
+      ],
+      "structure": "C3",
+      "engine_time_ms": 49.68,
+      "pari_time_ms": 2.77,
+      "verified": true
+    },
+    {
+      "category": "Non-Monogenic Cubic",
+      "polynomial": "x^3 + x^2 - 2*x + 8",
+      "label": "Dedekind cubic idx=2",
+      "degree": 3,
+      "signature": [
+        1,
+        1
+      ],
+      "discriminant": -503,
+      "index": 2,
+      "index_divisors": [
+        2
+      ],
+      "minkowski_bound": 6.3457301127901795,
+      "factor_base_size": 6,
+      "relations_harvested": 56,
+      "lll_calls": 7,
+      "class_number": 1,
+      "invariant_factors": [],
+      "structure": "trivial (C1)",
+      "engine_time_ms": 34.35,
+      "pari_time_ms": 4.86,
+      "verified": true
+    }
+  ]
+}
